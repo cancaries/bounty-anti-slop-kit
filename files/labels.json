@@ -1,0 +1,52 @@
+[
+  {
+    "name": "ai-assisted",
+    "color": "D0E7FF",
+    "description": "Contributor disclosed AI assistance."
+  },
+  {
+    "name": "needs-reproduction",
+    "color": "F9D0C4",
+    "description": "PR needs before/after reproduction or acceptance evidence."
+  },
+  {
+    "name": "needs-tests",
+    "color": "F9D0C4",
+    "description": "PR needs test, lint, type, or verification output."
+  },
+  {
+    "name": "low-evidence",
+    "color": "FDE68A",
+    "description": "Submission is not reviewable until more evidence is provided."
+  },
+  {
+    "name": "duplicate-pr",
+    "color": "E5E7EB",
+    "description": "Duplicates an active PR or already-reviewed approach."
+  },
+  {
+    "name": "bounty: candidate",
+    "color": "BFDBFE",
+    "description": "Issue may be eligible for bounty-backed work."
+  },
+  {
+    "name": "bounty: in-review",
+    "color": "93C5FD",
+    "description": "PR has enough evidence for bounty review."
+  },
+  {
+    "name": "bounty: accepted",
+    "color": "A7F3D0",
+    "description": "Maintainers accepted the bounty submission."
+  },
+  {
+    "name": "bounty: rejected",
+    "color": "FCA5A5",
+    "description": "Submission is not eligible for bounty payment."
+  },
+  {
+    "name": "payment-risk",
+    "color": "FDBA74",
+    "description": "Payment or payout details require private/platform handling."
+  }
+]

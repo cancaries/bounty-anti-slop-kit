@@ -1,0 +1,14 @@
+Bounty Anti-Slop Kit v1.0.0
+
+Initial release:
+
+- Repository-ready bounty rules.
+- AI-assisted contribution policy.
+- PR template.
+- Bounty issue template.
+- Maintainer canned replies.
+- Label set.
+- Copilot review instructions.
+- Optional PR evidence workflow example.
+- Before/after examples.
+- Safe install scripts for PowerShell and shell.

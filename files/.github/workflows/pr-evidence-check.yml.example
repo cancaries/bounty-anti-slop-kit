@@ -1,0 +1,38 @@
+name: PR evidence check
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  check-pr-template:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check required PR sections
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const body = context.payload.pull_request.body || "";
+            const required = [
+              "## Linked Issue",
+              "## Scope",
+              "## Reproduction Or Acceptance Evidence",
+              "## Tests Or Checks Run",
+              "## AI Assistance Disclosure",
+              "## Bounty Review",
+              "## Risk And Rollback"
+            ];
+
+            const missing = required.filter((heading) => !body.includes(heading));
+
+            if (missing.length > 0) {
+              core.setFailed(
+                `PR body is missing required section(s): ${missing.join(", ")}`
+              );
+            } else {
+              core.info("PR body contains the required evidence sections.");
+            }

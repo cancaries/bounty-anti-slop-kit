@@ -1,0 +1,108 @@
+name: Bounty issue
+description: Create a bounty-ready issue with acceptance criteria and review rules.
+title: "[Bounty]: "
+labels:
+  - "bounty: candidate"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for issues that may receive a bounty or attract drive-by PRs.
+        Be specific enough that a maintainer can judge whether a PR solved the issue.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is broken or missing?
+      placeholder: The CLI returns exit code 0 when config validation fails.
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: Current behavior
+      description: Show the current behavior, command, output, or user-visible result.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What should happen instead?
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: List the conditions a PR must satisfy to be considered.
+      placeholder: |
+        - Invalid config exits non-zero.
+        - Existing valid config path still exits 0.
+        - Regression test covers the invalid config case.
+    validations:
+      required: true
+
+  - type: textarea
+    id: non-goals
+    attributes:
+      label: Non-goals
+      description: What should contributors avoid changing?
+      placeholder: |
+        - Do not redesign the config schema.
+        - Do not rewrite unrelated CLI output.
+    validations:
+      required: false
+
+  - type: textarea
+    id: required-evidence
+    attributes:
+      label: Required evidence
+      description: What should a PR include for review?
+      placeholder: |
+        - Before/after command output.
+        - Test command and result.
+        - Explanation of scope.
+    validations:
+      required: true
+
+  - type: input
+    id: bounty
+    attributes:
+      label: Bounty amount or platform link
+      description: Add amount or link to Algora, BountyHub, BOSS, or other platform.
+      placeholder: "$25 via ..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: attempt-policy
+    attributes:
+      label: Attempt policy
+      description: How should contributors coordinate before opening PRs?
+      options:
+        - No assignment. Maintainers review complete PRs only.
+        - Comment before starting. Maintainers may acknowledge one attempt.
+        - Ask for assignment before starting.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: duplicate-policy
+    attributes:
+      label: Duplicate policy
+      options:
+        - label: Duplicate PRs may be closed without bounty review.
+          required: true
+        - label: The first PR is not automatically the winner.
+          required: true
+        - label: Maintainer acceptance is required before bounty eligibility.
+          required: true
+        - label: Contributors should not post private payment details publicly.
+          required: true
