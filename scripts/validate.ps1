@@ -14,6 +14,7 @@ $required = @(
     "CODE_OF_CONDUCT.md",
     "PROJECT_SCOPE.md",
     "SUPPORT.md",
+    "docs\index.html",
     "docs\demo.md",
     "docs\adoption-playbook.md",
     "docs\customization-guide.md",

@@ -61,6 +61,7 @@ bounty-anti-slop-kit/
     validate.sh
     validate.ps1
   docs/
+    index.html
     demo.md
     adoption-playbook.md
     customization-guide.md
