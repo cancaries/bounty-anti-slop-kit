@@ -40,6 +40,7 @@ bounty-anti-slop-kit/
   SECURITY.md
   CODE_OF_CONDUCT.md
   PROJECT_SCOPE.md
+  SUPPORT.md
   VERSION.txt
   files/
     BOUNTY-RULES.md
@@ -60,6 +61,8 @@ bounty-anti-slop-kit/
     validate.sh
     validate.ps1
   docs/
+    demo.md
+    adoption-playbook.md
     customization-guide.md
     limitations.md
   .github/
@@ -105,6 +108,8 @@ After installing, open your repository and check:
 
 Then read:
 
+- `docs/demo.md`
+- `docs/adoption-playbook.md`
 - `examples/before/weak-bounty-issue.md`
 - `examples/after/guarded-bounty-issue.md`
 - `examples/after/acceptable-pr.md`
@@ -207,6 +212,11 @@ standard.
 Read [DISCLAIMER.md](DISCLAIMER.md) before adopting the kit. This project is not
 legal advice, does not detect AI-generated code, does not guarantee bounty
 payment, and does not replace any bounty platform's terms.
+
+## Support
+
+For bugs and documentation issues, open a GitHub issue. For commercial help
+customizing the kit for a repository, see [SUPPORT.md](SUPPORT.md).
 
 ## License
 
